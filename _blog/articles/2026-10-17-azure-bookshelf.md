@@ -15,6 +15,11 @@ permalink: /azure-bookshelf
 - [Exploring Microsoft Foundry](https://scribehow.com/o/ZY1mpfUWREm8HX6hm6Zx_w/viewer/Exploring_Microsoft_Foundry_DEMO_3000023010__FjCpuv54TUmZomTl5Mti8Q)
 - [Exploring Models in Microsoft Foundry](https://scribehow.com/o/ZY1mpfUWREm8HX6hm6Zx_w/viewer/Exploring_Models_in_Microsoft_Foundry_DEMO_3000023015__rrm4KYdmTvyGx2pIROLjTA)
 - [Deploying a Model using Microsoft Foundry](https://scribehow.com/o/ZY1mpfUWREm8HX6hm6Zx_w/viewer/Deploying_a_Model_using_Microsoft_Foundry_DEMO_3000023020__vAdcq-TaS1uyJ1Fe--z8tQ)
+- [Troubleshooting Model Deployment Quota in Microsoft Foundry](https://scribehow.com/o/ZY1mpfUWREm8HX6hm6Zx_w/viewer/Troubleshooting_Model_Deployment_Quota_in_Microsoft_Foundry_DEMO__IaFJLcANR7ag5QjKxmgeZw)
+
+## OpenAI
+
+- [Creating an OpenAI Account](https://scribehow.com/o/ZY1mpfUWREm8HX6hm6Zx_w/viewer/Creating_an_OpenAI_Account_DEMO_SECTION_3000016200__HWrbwU0FQ9-ab6VblsOtlQ)
 
 ## Text Analysis
 
